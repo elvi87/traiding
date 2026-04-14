@@ -1,0 +1,11 @@
+version: "3.8"
+
+services:
+  trading-bot:
+    container_name: traiding-bot
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    env_file:
+      - .env
